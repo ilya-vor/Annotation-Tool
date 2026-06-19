@@ -69,7 +69,6 @@ A tkinter GUI that helps correct ground-truth labels where the model makes mista
 | Script | Purpose |
 |---|---|
 | `main.py` | Train the model (hardcoded hyperparams). Classes from `data.yaml`. |
-| `select_best.py` | Run inference on all images, copy top 1000 by F1@0.5 to `dataset/test/` |
 | `test.py` | Evaluate model on clean + 5 degraded versions (overexposure, occlusion, motion blur, glare, smoke/haze) |
 | `predict_one.py` | Run inference on a single image |
 
@@ -91,5 +90,4 @@ A tkinter GUI that helps correct ground-truth labels where the model makes mista
 - GPU auto-detected (falls back to CPU).
 - All scripts use `freeze_support()` for Windows multiprocessing — do not remove.
 - No pinned dependencies, no `requirements.txt`.
-- No `.gitignore` — `__pycache__/`, `runs/`, `*.pt`, `labels.cache` are all tracked.
 - `annotation_app.py` currently scans `dataset/test1/` (hardcoded in `main()`).
